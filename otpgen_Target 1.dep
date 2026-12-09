@@ -1,7 +1,0 @@
-Dependencies for Project 'otpgen', Target 'Target 1': (DO NOT MODIFY !)
-F (.\Startup.s)(0x00000000)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Users\dell\AppData\Local\Keil_v5\ARM\RV31\Inc -I C:\Users\dell\AppData\Local\Keil_v5\ARM\CMSIS\Include -I C:\Users\dell\AppData\Local\Keil_v5\ARM\Inc\Philips --list "Startup.lst" --xref -o "Startup.o" --depend "Startup.d")
-F (.\pins.h)(0x6B16EF89)()
-F (.\otp (1).c)(0x6B16EF89)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Users\dell\AppData\Local\Keil_v5\ARM\RV31\Inc -I C:\Users\dell\AppData\Local\Keil_v5\ARM\CMSIS\Include -I C:\Users\dell\AppData\Local\Keil_v5\ARM\Inc\Philips -o "otp (1).o" --omf_browse "otp (1).crf" --depend "otp (1).d")
-F (.\uartt (1).h)(0x6B16CDFA)()
-F (.\lcd_headerr (1).h)(0x6B16EF89)()
-F (.\gsmcode (1).h)(0x6B16EF89)()
